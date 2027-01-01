@@ -7,6 +7,8 @@ Three lifestyle product lines. 12 whole-food ingredients. Zero shelf inventory.
 
 ---
 
+**Project portfolio:** [Muhammad Aftab Shaukat](https://aftabshaukat.me/work.html) — commerce and product-information systems exploration.
+
 ## Products
 
 | Theme | Product | Audience |
